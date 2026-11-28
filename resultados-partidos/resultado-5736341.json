@@ -1,0 +1,144 @@
+{
+  "codacta": "5736341",
+  "categoria": "PRIMERA FÚTBOL FEMENINO",
+  "grupo": "Grupo 1",
+  "jornada": "4",
+  "fecha": "28-11-2026",
+  "campo": "ALCALA - CIUDAD DPTVA. EL VAL 1 (HA)",
+  "resultado": {
+    "local": 4,
+    "visitante": 1,
+    "propioLocal": false,
+    "juegaEnPenalta": false,
+    "equipoPropio": "C.D. VILLA BUITRAGO DEL LOZOYA",
+    "codigoEquipoPropio": "17138002",
+    "rival": "R.S.D. ALCALA S.A.D. 'B'",
+    "escudoPropioUrl": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014265999_BUITRAGO.png",
+    "escudoRivalUrl": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000103781_escudo_rsda_nuevo.jpg?nova=1",
+    "escudoPropio": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASwAAAEsCAYAAAB5fY51AAAI+klEQVR4nO3cMa4TORjA8W/3rcQFaOhoucM7ARIlV+BYtFyAjjZCoqBH1JRcgOptsXq7IZu8zGQ8tj/792tBiTOe/OWYMREAAAAAAAAAAAAAAADDu7+/f2g9BsbzR+sBMI6nInU4HNxrbOYmYrM1qynhYgs3Dzcp8ZNPvFjLDcMqe+xNCRdLuVG4quYGunjxFDcHZ22N1P39fRwOh01jEC9OuSH4TYlQnRIuSnEjsEukLhEvtjD5E6sZqlPCxS1M+mRaRuoS8WIpEz2BHiN1iXjxFJM7sEyhOiVcnGNSB5M5UpeIF49M5CBGDNUp4cIEJjZDpC4RrzmZtGRmjtQl4jUPE5WEUF0nXOMzQR0TqduJ15hMSoeEqhzhGovJ6IRI7U+88jMBDYlUO+KVk4vegFD1Q7hycbErEan+iVf/XOCdCVU+wtUvF3YHIjUO8eqLi1mISI1PvNpzATcSqvkIVzsu3A1EikfiVZeLtYJQcYlw1eEiXSFSrCVe+3FhzhApShGvslyMI0LFXoSrjOkvgkhRm3jdbtoPLlS0JlzrTfWBRYpeidcyw39IkSIb8bps2A8mVGQnXP831AcSKUYlXv8Y4kMIFbOYPVxpBy9SzG7GeKUasEjBebPEK8UghQqWGT1c3Q5OpGCbEePV3YCECsoaKVxdDESkoI7s8Wr25iIFbWWMV/U3FCroS6ZwVXkjkYIceo/Xri8uVJBTr+Eq/qIiBWPpKV5/lXqhLUQK+nX8/dwar62aBkuoIJfH72yrcFUPlkhBfq1WXdWCJVQwppqrrj93fweAQgQLSEOwgDQEC0hDsIA0BAtIQ7CANAQLSEOwgDQEC0hDsIA0BAtIQ7CANAQLSEOwgDQEC0hDsIA0BAtIQ7CANAQLSEOwgDQEC0hDsIA0BAtIQ7CANAQLSEOwgDQEC0hDsIA0BAtIQ7CANAQLSEOwgDQEC0hDsIA0BAtIQ7CANAQLSEOwgDQEC0hDsIA0BAtIQ7CANAQLSEOwgDQEC0hDsIA0BAtIQ7CANAQLSEOwgDQEC0hDsIA0BAtIQ7CANAQLSEOwgDQEC0hDsIA0BAtIQ7CANAQLSEOwgDQEC0hDsIA0BAtIQ7CANAQLSEOwgDQEC0hDsIA0/mo9AMby8uXLeP36ddzd3cWnT5/i27dvrYfEQASLot68eRMfPnyIX79+xbt37wSLogSLoj5//hw/f/6Mu7u7ePbsWevhMBh7WBT19evXiIh48eJF/Pjxo/FoGI1gsYtXr17Fly9fWg+DwQgWu3j+/Hl8//699TAYjGCxi48fP8bDw0PrYTAYwWIXb9++bT0EBiRY7OL9+/eth8CABAtIQ7CANAQLSEOwgDQEC0hDsIA0BAtIQ7CANAQLSEOwgDQEC0hDsIA0BAtIQ7CANAQLSEOwgDQEC0hDsIA0BAtIQ7CANAQLSEOwgDQEC0hDsIA0qgXrcDjUeiugslrf76orLNGC8dT8XhcP1uFw+OPKn5d+S6CRa9/naz1Ya5cVlmjB+GrHKiKi+Aseu7+/f1jwd/YcAlDYkgXHHrGK2HkPa8mgrbYgj5axiqiw6S5aMIbWsYrY+SfhMT8PIa8W+1XnVAvWo2vhEi3oSy+ximjwpLt/QYQ8eopVRKOjOaIF/estVhENzxKKFvSrx1hFND78LFrQn15jFdHB/9YgWtCPnmMV0UGwIkQLetB7rCI6CVaEaEFLGWIV0eA5rGs8YAr19PD0+hrdrLAeOcoDdWSLVUSHwYoQLdhbxlhFdPiT8Jifh1Belv2qc7od2DHnD6GMzLGK6PQn4Sn/ggjbZY9VRJJgRYgWbDFCrCISBStCtOAWo8QqIlmwIkQL1hgpVhEJgxUhWrDEaLGKSBqsCNGCp4wYq4jEwYoQLThn1FhFJHkO6xoPmELep9fXSL3CeuQoD7ObIVYRgwQrQrSY1yyxihjkJ+EpR3mYxcj7VecMs8I6ZjOeGcwWq4hBgxUhWoxtxlhFDBysCNFiTLPGKmLwYEWIFmOZOVYREwQrQrQYw+yxipgkWBGiRW5i9Y9pghUhWuQkVv+ZKlgRokUuYvW7qT7sMecP6dlMT6+vMd0K65GjPPRKrC6bNlgRokV/xOpp037wU84f0pr9quumXmEdsxlPS2K1jGAdES1aEKvlBOuEaFGTWK0jWGeIFjWI1XqCdYFosSexuo1gPUG02INY3U6wrhAtShKrbQRrAdGiBLHazgVawflDbuHp9XKssFZwlIe1xKoswVpJtFhKrMpzsTZw/pBL7FftwwprA5vxnCNW+xGsjUSLY2K1L8EqQLSIEKsaBKsQ0ZqbWNUhWAWJ1pzEqh7BKky05iJWdQnWDkRrDmJVn2DtRLTGJlZtuKg7c/5wLJ5eb8sKa2eO8oxDrNoTrApEKz+x6oMLXJnzh/nYr+qHFVZlNuNzEau+CFYDopWDWPVHsBoRrb6JVZ8EqyHR6pNY9UuwGhOtvohV3wSrA6LVB7Hqn2B1QrTaEqscBKsjotWGWOVhIjrk/GEdnl7PxwqrQ47y7E+schKsTonWfsQqL5OSgPOH5divys0KKwGb8WWIVX6ClYRobSNWYxCsRETrNmI1DsFKRrTWEauxCFZCorWMWI1HsJISraeJ1ZgEKzHROk+sxiVYyYnW78RqbCZvELOfP/T0+hyssAYx81EesZqHYA1kxmiJ1VxM5KBmOH9ov2o+VliDGn0zXqzmJFgDGzVaYjUvwRrcaNESq7kJ1gRGiZZYIViTyB4tsSJCsKaSNVpixSPBmky2aIkVxwRrQlmiJVacMuET6/X8oafXucQKa2I9HuURK54iWJPrKVpixTUmn3+1PH9ov4olrLD4V6vNeLFiKcHiN7WjJVasIVj8T61oiRVrCRZn7R0tseIWgsVFe0VLrLiVYPGk0tESK7YQLK4qFS2xYivBYpGt0RIrSnCTsMra84eeXqckKyxWWXOUR6wozc3CTZastK4RK9Zyw7DJLeESKm7lJyGbrI2PWLGFYLHZ0giJFVsJFkUseOxBrNhMsCjmUpTEilIEi6JO4yRWQPdKPPYAAAAAAAAAAAAAAEzqbzfiixJ5DufhAAAAAElFTkSuQmCC",
+    "escudoRival": "data:image/jpeg;base64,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"
+  },
+  "alineacion": [
+    {
+      "dorsal": "1",
+      "nombre": "SILVIA MORILLO MORAGA",
+      "capitan": false,
+      "portero": true
+    },
+    {
+      "dorsal": "2",
+      "nombre": "CARMEN ABAD MARTIN",
+      "capitan": false,
+      "portero": false
+    },
+    {
+      "dorsal": "4",
+      "nombre": "ERIKA RAMIREZ MARTIN",
+      "capitan": false,
+      "portero": false
+    },
+    {
+      "dorsal": "7",
+      "nombre": "RAQUEL SÁNCHEZ MUÑOZ",
+      "capitan": false,
+      "portero": false
+    },
+    {
+      "dorsal": "8",
+      "nombre": "LUCIA ESTEBAN GONZALEZ",
+      "capitan": false,
+      "portero": false
+    },
+    {
+      "dorsal": "11",
+      "nombre": "ELENA SANTOS DEL VALLE",
+      "capitan": false,
+      "portero": false
+    },
+    {
+      "dorsal": "14",
+      "nombre": "PILAR NARRO CALAHORRO",
+      "capitan": false,
+      "portero": false
+    },
+    {
+      "dorsal": "16",
+      "nombre": "ALBA GARCIA FERNANDEZ",
+      "capitan": false,
+      "portero": false
+    },
+    {
+      "dorsal": "18",
+      "nombre": "SANDRA RAMÍREZ GALLEGO",
+      "capitan": true,
+      "portero": false
+    },
+    {
+      "dorsal": "27",
+      "nombre": "DANIELA MARTÍN INFANTE",
+      "capitan": false,
+      "portero": false
+    },
+    {
+      "dorsal": "47",
+      "nombre": "IRIA NAVARRO MELERO",
+      "capitan": false,
+      "portero": false
+    }
+  ],
+  "suplentes": [
+    {
+      "dorsal": "",
+      "nombre": "ALEJANDRA MUÑOZ ALCÁZAR"
+    },
+    {
+      "dorsal": "",
+      "nombre": "ANDREEA MERLAN GRIGORE"
+    }
+  ],
+  "golesPropios": [
+    {
+      "jugador": "ERIKA RAMIREZ MARTIN",
+      "minuto": 24
+    }
+  ],
+  "golesRival": [
+    {
+      "minuto": 17
+    },
+    {
+      "minuto": 53
+    },
+    {
+      "minuto": 65
+    },
+    {
+      "minuto": 83,
+      "esPropia": true
+    }
+  ],
+  "hatTricks": [],
+  "tarjetas": [
+    {
+      "jugador": "ESTEBAN GONZALEZ, LUCIA",
+      "minuto": 34,
+      "expulsion": false
+    },
+    {
+      "jugador": "MARTÍN INFANTE, DANIELA",
+      "minuto": 66,
+      "expulsion": false
+    },
+    {
+      "jugador": "NAVARRO MELERO, IRIA",
+      "minuto": 84,
+      "expulsion": false
+    },
+    {
+      "jugador": "NARRO CALAHORRO, PILAR",
+      "minuto": 89,
+      "expulsion": false
+    }
+  ],
+  "expulsiones": []
+}
