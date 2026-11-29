@@ -1,0 +1,175 @@
+{
+  "fecha": "29-11-2026",
+  "hatTricks": [],
+  "tarjetas": [],
+  "grupo": "Liga",
+  "alineacion": [
+    {
+      "portero": false,
+      "nombre": "Xory",
+      "dorsal": "9",
+      "posicion": "delantero",
+      "capitan": false
+    },
+    {
+      "posicion": "delantero",
+      "portero": false,
+      "dorsal": "5",
+      "nombre": "Afa",
+      "capitan": false
+    },
+    {
+      "portero": false,
+      "posicion": "defensa",
+      "dorsal": "6",
+      "capitan": false,
+      "nombre": "Ricardo"
+    },
+    {
+      "capitan": false,
+      "posicion": "portero",
+      "nombre": "Ato",
+      "dorsal": "88",
+      "portero": true
+    },
+    {
+      "portero": false,
+      "capitan": false,
+      "dorsal": "27",
+      "nombre": "Dieguito",
+      "posicion": "centrocampista"
+    },
+    {
+      "portero": false,
+      "dorsal": "14",
+      "nombre": "Claus",
+      "posicion": "centrocampista",
+      "capitan": false
+    },
+    {
+      "nombre": "Pana",
+      "portero": false,
+      "posicion": "centrocampista",
+      "dorsal": "20",
+      "capitan": false
+    },
+    {
+      "portero": false,
+      "nombre": "Puli",
+      "dorsal": "98",
+      "posicion": "centrocampista",
+      "capitan": false
+    },
+    {
+      "portero": false,
+      "dorsal": "18",
+      "nombre": "Sacha",
+      "posicion": "defensa",
+      "capitan": false
+    },
+    {
+      "posicion": "defensa",
+      "capitan": false,
+      "nombre": "Chaski",
+      "portero": false,
+      "dorsal": "50"
+    },
+    {
+      "capitan": false,
+      "nombre": "Chencho",
+      "dorsal": "96",
+      "portero": false,
+      "posicion": "defensa"
+    }
+  ],
+  "categoria": "VETERANOS",
+  "suplentes": [
+    {
+      "nombre": "Danilo",
+      "dorsal": "23"
+    },
+    {
+      "nombre": "Gelo",
+      "dorsal": "99"
+    },
+    {
+      "dorsal": "11",
+      "nombre": "Juanjo"
+    },
+    {
+      "nombre": "César",
+      "dorsal": "8"
+    },
+    {
+      "nombre": "Josek",
+      "dorsal": "26"
+    },
+    {
+      "dorsal": "17",
+      "nombre": "Alber"
+    },
+    {
+      "dorsal": "21",
+      "nombre": "Pache"
+    },
+    {
+      "nombre": "Mini",
+      "dorsal": "31"
+    }
+  ],
+  "codacta": "veteranos-2026-11-29",
+  "campo": "Campo de Loeches",
+  "jornada": "9",
+  "golesPropios": [
+    {
+      "minuto": "5",
+      "jugador": "Afa"
+    },
+    {
+      "minuto": "25",
+      "jugador": "Xory"
+    },
+    {
+      "minuto": "49",
+      "jugador": "Xory"
+    },
+    {
+      "minuto": "57",
+      "jugador": "Danilo"
+    },
+    {
+      "minuto": "64",
+      "jugador": "Danilo"
+    },
+    {
+      "minuto": "73",
+      "jugador": "Danilo"
+    }
+  ],
+  "expulsiones": [
+    {
+      "jugador": "Jugador del rival",
+      "expulsion": true
+    }
+  ],
+  "resultado": {
+    "rival": "Loeches",
+    "escudoPropioUrl": "",
+    "local": 3,
+    "visitante": 6,
+    "equipoPropio": "C.D. VILLA DE BUITRAGO",
+    "propioLocal": false,
+    "escudoRivalUrl": "/escudos-cache/LOECHES.png"
+  },
+  "golesRival": [
+    {
+      "minuto": ""
+    },
+    {
+      "minuto": ""
+    },
+    {
+      "minuto": ""
+    }
+  ]
+}
