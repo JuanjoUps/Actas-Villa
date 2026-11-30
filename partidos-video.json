@@ -154,7 +154,7 @@
     "hora": "20:00",
     "campo": "EL MOLAR - CENT. DEP. FUENTE DEL TORO (HA)(HA)",
     "esLocal": false,
-    "finalizado": false,
+    "finalizado": true,
     "temporada": "22",
     "competicion": "26738300",
     "grupo": "26738302"
@@ -602,7 +602,7 @@
     "hora": "16:30",
     "campo": "LA CABRERA - C.D.M. JULIAN BERRENDERO (HA)(HA)",
     "esLocal": false,
-    "finalizado": false,
+    "finalizado": true,
     "temporada": "22",
     "competicion": "26737768",
     "grupo": "26737774"
@@ -1050,7 +1050,7 @@
     "hora": "14:00",
     "campo": "TRES CANTOS - KEKA VEGA (HA)(HA)",
     "esLocal": false,
-    "finalizado": false,
+    "finalizado": true,
     "temporada": "22",
     "competicion": "26737828",
     "grupo": "26737830"
@@ -1498,7 +1498,7 @@
     "hora": "12:00",
     "campo": "BUITRAGO (HA)(HA)",
     "esLocal": true,
-    "finalizado": false,
+    "finalizado": true,
     "temporada": "22",
     "competicion": "26738141",
     "grupo": "26738146"
@@ -1850,7 +1850,7 @@
     "hora": "14:15",
     "campo": "ALCALA - CIUDAD DPTVA. EL VAL 1 (HA)(HA)",
     "esLocal": false,
-    "finalizado": false,
+    "finalizado": true,
     "temporada": "22",
     "competicion": "26737874",
     "grupo": "26737875"
@@ -2298,7 +2298,7 @@
     "hora": "11:00",
     "campo": "TORRELAGUNA - PVO. MPAL ANTONIO MARTÍN F7(HA)(HA)",
     "esLocal": true,
-    "finalizado": false,
+    "finalizado": true,
     "temporada": "22",
     "competicion": "26737943",
     "grupo": "27642668"
@@ -2311,10 +2311,10 @@
     "rival": "C.D. MIRAFLORES DE LA SIERRA 'B'",
     "rivalEscudo": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011735536_acolor_logo_futbol_AF_08_08_2024.png",
     "fecha": "28-11-2026",
-    "hora": "13:00",
+    "hora": "13:05",
     "campo": "TORRELAGUNA - PVO. MPAL ANTONIO MARTÍN F7(HA)(HA)",
     "esLocal": true,
-    "finalizado": false,
+    "finalizado": true,
     "temporada": "22",
     "competicion": "26737943",
     "grupo": "27642668"

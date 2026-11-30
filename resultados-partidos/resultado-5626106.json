@@ -1,0 +1,131 @@
+{
+  "codacta": "5626106",
+  "categoria": "SEGUNDA AFICIONADO",
+  "grupo": "Grupo 2",
+  "jornada": "10",
+  "fecha": "29-11-2026",
+  "campo": "EL MOLAR - CENT. DEP. FUENTE DEL TORO (HA)",
+  "resultado": {
+    "local": 0,
+    "visitante": 2,
+    "propioLocal": false,
+    "juegaEnPenalta": false,
+    "equipoPropio": "C.D. VILLA BUITRAGO DEL LOZOYA",
+    "codigoEquipoPropio": "846904",
+    "rival": "C.D. MOLAREÑO 'B'",
+    "escudoPropioUrl": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014265999_BUITRAGO.png",
+    "escudoRivalUrl": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011241791_escudo__1_.jpg?nova=1",
+    "escudoPropio": "data:image/png;base64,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",
+    "escudoRival": "data:image/jpeg;base64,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"
+  },
+  "alineacion": [
+    {
+      "dorsal": "1",
+      "nombre": "CESAR MARTIN DIAZ",
+      "capitan": false,
+      "portero": true
+    },
+    {
+      "dorsal": "6",
+      "nombre": "ALBERTO JIMENEZ SANZ",
+      "capitan": false,
+      "portero": false
+    },
+    {
+      "dorsal": "8",
+      "nombre": "VÍCTOR SANZ POBO",
+      "capitan": false,
+      "portero": false
+    },
+    {
+      "dorsal": "11",
+      "nombre": "SERGIO MORENO CAMBARA",
+      "capitan": false,
+      "portero": false
+    },
+    {
+      "dorsal": "12",
+      "nombre": "ALEJANDRO FERNANDEZ CODINA",
+      "capitan": false,
+      "portero": false
+    },
+    {
+      "dorsal": "16",
+      "nombre": "ADRIAN RODRIGUEZ SOTILLO",
+      "capitan": false,
+      "portero": false
+    },
+    {
+      "dorsal": "17",
+      "nombre": "JULIO RAMIREZ ALCAZAR",
+      "capitan": false,
+      "portero": false
+    },
+    {
+      "dorsal": "19",
+      "nombre": "JOSE LUIS CARMONA IBAÑEZ",
+      "capitan": false,
+      "portero": false
+    },
+    {
+      "dorsal": "22",
+      "nombre": "VICTOR RODRIGUEZ SOLERA",
+      "capitan": true,
+      "portero": false
+    },
+    {
+      "dorsal": "27",
+      "nombre": "ALEJANDRO MARTIN INFANTE",
+      "capitan": false,
+      "portero": false
+    },
+    {
+      "dorsal": "30",
+      "nombre": "ROBERTO DIAZ GARCIA",
+      "capitan": false,
+      "portero": false
+    }
+  ],
+  "suplentes": [
+    {
+      "dorsal": "",
+      "nombre": "JOSE MANUEL LOPEZ MORENO"
+    },
+    {
+      "dorsal": "",
+      "nombre": "RAUL VEGA CASAS"
+    },
+    {
+      "dorsal": "",
+      "nombre": "JESÚS JAEN NUÑEZ"
+    },
+    {
+      "dorsal": "",
+      "nombre": "MARCOS MERINO FERNÁNDEZ"
+    },
+    {
+      "dorsal": "",
+      "nombre": "IVAN PEREZ IGLESIAS"
+    }
+  ],
+  "golesPropios": [
+    {
+      "jugador": "ROBERTO DIAZ GARCIA",
+      "minuto": 64
+    },
+    {
+      "jugador": "Gol en propia puerta (rival)",
+      "minuto": 80
+    }
+  ],
+  "golesRival": [],
+  "hatTricks": [],
+  "tarjetas": [
+    {
+      "jugador": "SANZ POBO, VÍCTOR",
+      "minuto": 26,
+      "expulsion": false
+    }
+  ],
+  "expulsiones": []
+}
