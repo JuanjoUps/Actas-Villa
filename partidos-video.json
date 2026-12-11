@@ -2250,7 +2250,7 @@
     "hora": "18:00",
     "campo": "BUITRAGO (HA)(HA)",
     "esLocal": true,
-    "finalizado": false,
+    "finalizado": true,
     "temporada": "22",
     "competicion": "26737943",
     "grupo": "27642668"
