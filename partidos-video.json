@@ -2954,7 +2954,7 @@
     "hora": "18:00",
     "campo": "PEDREZUELA - PVO. MUNICIPAL (HA)(HA)",
     "esLocal": false,
-    "finalizado": false,
+    "finalizado": true,
     "temporada": "22",
     "competicion": "26797573",
     "grupo": "28112552"
