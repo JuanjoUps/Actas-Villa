@@ -1,16 +1,16 @@
 {
   "Senior (Segunda Aficionado)": {
-    "posicion": 10,
-    "puntos": 12,
+    "posicion": 8,
+    "puntos": 15,
     "totalEquipos": 15
   },
   "Alevín F-7": {
-    "posicion": 7,
-    "puntos": 11,
+    "posicion": 8,
+    "puntos": 12,
     "totalEquipos": 13
   },
   "Cadete": {
-    "posicion": 3,
+    "posicion": 4,
     "puntos": 19,
     "totalEquipos": 13
   },
@@ -20,12 +20,12 @@
     "totalEquipos": 16
   },
   "Fútbol femenino": {
-    "posicion": 10,
-    "puntos": 0,
+    "posicion": 8,
+    "puntos": 3,
     "totalEquipos": 10
   },
   "Benjamín F-7 (A)": {
-    "posicion": 4,
+    "posicion": 5,
     "puntos": 19,
     "totalEquipos": 14
   },
