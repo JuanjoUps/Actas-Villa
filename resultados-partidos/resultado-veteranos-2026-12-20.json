@@ -1,0 +1,164 @@
+{
+  "jornada": "11",
+  "hatTricks": [],
+  "fecha": "20-12-2026",
+  "categoria": "VETERANOS",
+  "golesRival": [
+    {
+      "minuto": ""
+    },
+    {
+      "minuto": ""
+    },
+    {
+      "minuto": ""
+    },
+    {
+      "minuto": ""
+    },
+    {
+      "minuto": ""
+    }
+  ],
+  "tarjetas": [],
+  "campo": "Campo de CF Fuente el Saz",
+  "expulsiones": [],
+  "golesPropios": [
+    {
+      "minuto": "21",
+      "jugador": "Xory"
+    },
+    {
+      "jugador": "Danilo",
+      "minuto": "55"
+    },
+    {
+      "minuto": "63",
+      "jugador": "Rober"
+    }
+  ],
+  "suplentes": [
+    {
+      "dorsal": "5",
+      "nombre": "Afa"
+    },
+    {
+      "nombre": "Danilo",
+      "dorsal": "23"
+    },
+    {
+      "dorsal": "14",
+      "nombre": "Claus"
+    },
+    {
+      "nombre": "Juanjo",
+      "dorsal": "11"
+    },
+    {
+      "nombre": "Víctor",
+      "dorsal": "7"
+    },
+    {
+      "dorsal": "26",
+      "nombre": "Josek"
+    },
+    {
+      "dorsal": "20",
+      "nombre": "Pana"
+    },
+    {
+      "nombre": "Rober",
+      "dorsal": "28"
+    }
+  ],
+  "resultado": {
+    "local": 5,
+    "visitante": 3,
+    "escudoPropioUrl": "",
+    "equipoPropio": "C.D. VILLA DE BUITRAGO",
+    "propioLocal": false,
+    "escudoRivalUrl": "/escudos-cache/CF_FUENTE_EL_SAZ.png",
+    "rival": "CF Fuente el Saz"
+  },
+  "alineacion": [
+    {
+      "capitan": false,
+      "nombre": "Xory",
+      "posicion": "delantero",
+      "portero": false,
+      "dorsal": "9"
+    },
+    {
+      "portero": false,
+      "dorsal": "99",
+      "posicion": "centrocampista",
+      "nombre": "Gelo",
+      "capitan": false
+    },
+    {
+      "dorsal": "6",
+      "posicion": "defensa",
+      "portero": false,
+      "nombre": "Ricardo",
+      "capitan": false
+    },
+    {
+      "portero": false,
+      "nombre": "Dieguito",
+      "posicion": "centrocampista",
+      "capitan": false,
+      "dorsal": "27"
+    },
+    {
+      "portero": false,
+      "dorsal": "3",
+      "capitan": false,
+      "posicion": "defensa",
+      "nombre": "Nieva"
+    },
+    {
+      "capitan": false,
+      "dorsal": "1",
+      "nombre": "Gato",
+      "posicion": "portero",
+      "portero": true
+    },
+    {
+      "nombre": "César",
+      "posicion": "delantero",
+      "capitan": false,
+      "dorsal": "8",
+      "portero": false
+    },
+    {
+      "capitan": false,
+      "nombre": "Puli",
+      "portero": false,
+      "posicion": "centrocampista",
+      "dorsal": "98"
+    },
+    {
+      "posicion": "defensa",
+      "capitan": false,
+      "dorsal": "18",
+      "nombre": "Sacha",
+      "portero": false
+    },
+    {
+      "capitan": false,
+      "dorsal": "31",
+      "nombre": "Mini",
+      "posicion": "defensa",
+      "portero": false
+    },
+    {
+      "dorsal": "50",
+      "portero": false,
+      "posicion": "defensa",
+      "nombre": "Chaski",
+      "capitan": false
+    }
+  ],
+  "grupo": "Liga",
+  "codacta": "veteranos-2026-12-20"
+}
