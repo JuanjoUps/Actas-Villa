@@ -186,7 +186,7 @@
     "hora": "17:00",
     "campo": "LA CABRERA - C.D.M. JULIAN BERRENDERO (HA)(HA)",
     "esLocal": false,
-    "finalizado": false,
+    "finalizado": true,
     "temporada": "22",
     "competicion": "26738300",
     "grupo": "26738302"
@@ -634,7 +634,7 @@
     "hora": "12:30",
     "campo": "BUITRAGO (HA)(HA)",
     "esLocal": true,
-    "finalizado": false,
+    "finalizado": true,
     "temporada": "22",
     "competicion": "26737768",
     "grupo": "26737774"
@@ -1082,7 +1082,7 @@
     "hora": "11:30",
     "campo": "COLMENAR VIEJO - PVO. MPAL. LORENZO RICO (HA)(HA)",
     "esLocal": false,
-    "finalizado": false,
+    "finalizado": true,
     "temporada": "22",
     "competicion": "26737828",
     "grupo": "26737830"
@@ -1530,7 +1530,7 @@
     "hora": "11:00",
     "campo": "BUITRAGO (HA)(HA)",
     "esLocal": true,
-    "finalizado": false,
+    "finalizado": true,
     "temporada": "22",
     "competicion": "26738141",
     "grupo": "26738146"
@@ -1882,7 +1882,7 @@
     "hora": "17:00",
     "campo": "CAMARMA DE ESTERUELAS - PVO. MUNICIPAL (HA)(HA)",
     "esLocal": false,
-    "finalizado": false,
+    "finalizado": true,
     "temporada": "22",
     "competicion": "26737874",
     "grupo": "26737875"
@@ -2362,7 +2362,7 @@
     "hora": "09:00",
     "campo": "EL VELLON - MUNICIPAL LA NAVA (HA)(HA)",
     "esLocal": true,
-    "finalizado": false,
+    "finalizado": true,
     "temporada": "22",
     "competicion": "26737943",
     "grupo": "27642668"
@@ -2378,7 +2378,7 @@
     "hora": "10:00",
     "campo": "EL VELLON - MUNICIPAL LA NAVA (HA)(HA)",
     "esLocal": true,
-    "finalizado": false,
+    "finalizado": true,
     "temporada": "22",
     "competicion": "26737943",
     "grupo": "27642668"
